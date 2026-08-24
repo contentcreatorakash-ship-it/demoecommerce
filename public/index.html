@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>NovaMart — dummy shop for QA agents</title>
+  <link rel="stylesheet" href="/styles.css" />
+</head>
+<body>
+  <header>
+    <a class="brand" href="#" data-testid="nav-shop">NovaMart</a>
+    <form class="search" id="searchForm">
+      <label class="sr" for="q">Search</label>
+      <input id="q" data-testid="search-input" placeholder="Search mugs, tea, sleeves…" />
+      <button data-testid="search-btn" type="submit">Search</button>
+    </form>
+    <nav>
+      <button type="button" data-testid="login-open" id="btnAuth">Account</button>
+      <button type="button" data-testid="cart-link" id="btnCart">Cart <span data-testid="cart-qty" id="cartQty">0</span></button>
+      <button type="button" id="btnOrders">Orders</button>
+    </nav>
+  </header>
+  <div class="flash" id="flash" hidden></div>
+  <main>
+    <section id="view-shop">
+      <p class="kicker">System under test · used by the QA multi-agent factory</p>
+      <h1>Ship-ready desk kit.</h1>
+      <p class="lede">A tiny but real ecommerce API + UI so agents can gather, plan, automate, load-test, and file bugs.</p>
+      <div class="grid" id="grid" data-testid="product-grid"></div>
+    </section>
+    <section id="view-auth" hidden>
+      <h2>Account</h2>
+      <div class="split">
+        <form id="loginForm" class="card">
+          <h3>Log in</h3>
+          <label>Email<input data-testid="email" id="email" type="email" required /></label>
+          <label>Password<input data-testid="password" id="password" type="password" required /></label>
+          <button data-testid="login-btn" type="submit">Log in</button>
+          <p class="hint">shopper@novamart.test / Shopper123!</p>
+        </form>
+        <form id="registerForm" class="card">
+          <h3>Register</h3>
+          <label>Name<input id="rname" required /></label>
+          <label>Email<input id="remail" type="email" required /></label>
+          <label>Password<input id="rpass" type="password" minlength="8" required /></label>
+          <button data-testid="register-btn" type="submit">Create account</button>
+        </form>
+      </div>
+    </section>
+    <section id="view-cart" hidden>
+      <h2>Cart</h2>
+      <div id="cartBox"></div>
+      <form class="card" id="checkoutForm">
+        <h3>Checkout</h3>
+        <label>Name<input id="cname" required /></label>
+        <label>Address<input id="cline" required /></label>
+        <label>City<input id="ccity" required /></label>
+        <label>Coupon<input data-testid="coupon" id="coupon" placeholder="SAVE10" /></label>
+        <button data-testid="checkout-btn" type="submit">Place order</button>
+      </form>
+    </section>
+    <section id="view-orders" hidden>
+      <h2>Your orders</h2>
+      <div id="orderBox"></div>
+    </section>
+  </main>
+  <footer>NovaMart dummy store · API at <code>/api/*</code> · admin@novamart.test / Admin123!</footer>
+  <script src="/app.js"></script>
+</body>
+</html>
