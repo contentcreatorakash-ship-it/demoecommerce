@@ -31,3 +31,12 @@ Coupon: `SAVE10` · SKU `NM-TEA-OS` is out of stock.
 ## Stack
 
 Node.js, Fastify, TypeScript (`tsx`), static UI in `public/`.
+
+## Requirements docs
+
+PRD and technical specification (PDF + markdown) live in [`docs/`](./docs/):
+
+- [NovaMart PRD](./docs/novamart-prd.md) · [PDF](./docs/NovaMart-PRD.pdf)
+- [Tech spec](./docs/novamart-tech-spec.md) · [PDF](./docs/NovaMart-Tech-Spec.pdf)
+
+These are the sample documents for the QA Multi-Agent Factory intake flow.
